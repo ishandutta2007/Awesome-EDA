@@ -188,6 +188,7 @@ This repository serves as a comprehensive index for **ASIC, FPGA, and PCB design
 | [Chisel](https://github.com/chipsalliance/chisel) | ⚡ Hardware Construction | Scala-based hardware description language for parameterized RTL generation. |
 | [SpinalHDL](https://github.com/SpinalHDL/SpinalHDL) | 🧬 HDL Alternative | High-level Scala-based language with automated safety & clock crossing checks. |
 | [Amaranth](https://github.com/amaranth-lang/amaranth) | 🐍 Python HDL | Python-based HDL and toolchain for synchronous digital design. |
+| [Silicon Verdict](https://github.com/nazeeh111/Silicon-Verdict) | 🧪 Benchmark | Open arithmetic and DSP benchmark, iCEBreaker prototype and paired IHP test macro that freezes predictions before evaluating a later stage (pre-silicon pilot). |
 
 ---
 
