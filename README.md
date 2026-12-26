@@ -146,6 +146,7 @@ This repository serves as a comprehensive index for **ASIC, FPGA, and PCB design
 | [ALIGN](https://github.com/ALIGN-analoglayout/ALIGN-public) | 🤖 Automated analog layout synthesis. | 2018 | Virtuoso Layout XL | Cannot yet replicate manual "expert tricks" of human designers. |
 | [Qucs-S](https://github.com/ra3xdh/qucs_s) | 📊 Universal GUI for circuit simulation supporting ngspice and Xyce. | 2014 | Keysight ADS | Relies on external backends for actual SPICE solving. |
 | [Xyce](https://xyce.sandia.gov) | ⚡ Massively parallel, SPICE-compatible analog simulator from Sandia Labs. | 2002 | Cadence Spectre | Requires complex MPI multi-node configuration for clusters. |
+| [NodeSim](https://www.nodesimapp.com) | ⚡ Free browser-based SPICE simulator via ngspice WebAssembly with 277+ models, PTM BSIM3/BSIM4 CMOS, LTspice `.asc` import & KiCad `.net` export. | 2026 | NI Multisim, LTspice | Single-threaded browser WASM engine; non-SPICE MCUs are pinout stubs. |
 
 ---
 
