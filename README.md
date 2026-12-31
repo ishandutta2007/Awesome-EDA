@@ -70,6 +70,7 @@ This repository serves as a comprehensive index for **ASIC, FPGA, and PCB design
 - [OpenROAD Flow Tutorials](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) – Complete end-to-end flows.
 - [Yosys + nextpnr FPGA Workshop](https://github.com/YosysHQ/nextpnr) – Hands-on FPGA logic synthesis.
 - [KiCad + ngspice Simulation Labs](https://forum.kicad.info/) – Community projects.
+- [verilator5-ci-lite](https://github.com/bikabun09/verilator5-ci-lite) – MIT-licensed Verilator 5 + cocotb CI starter with APB3 smoke tests, a zero-warning lint gate, and a C++ throughput benchmark.
 
 ## 🛠️ Open-Source EDA Tools & Flows
 
